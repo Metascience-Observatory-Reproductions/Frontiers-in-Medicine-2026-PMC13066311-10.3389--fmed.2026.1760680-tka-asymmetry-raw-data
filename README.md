@@ -34,6 +34,8 @@ The article does not use the words "simulated", "synthetic" or "seed", and menti
 The workbook is reproduced by this program (shown in Python; the paper names no generator language and says its statistics used "IBM SPSS Statistics, Version 24.0"):
 
 ```python
+import numpy as np
+
 np.random.seed(42)
 age   = np.random.normal(68.34, 6.12, 125)
 sex   = np.random.choice(["Male", "Female"], 125, p=[0.416, 0.584])
